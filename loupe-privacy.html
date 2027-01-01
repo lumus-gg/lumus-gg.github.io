@@ -11,9 +11,9 @@ h1{font-size:1.8em}h2{font-size:1.25em;margin-top:1.6em}a{color:#2456c4}
 </head>
 <body>
 <h1>Loupe privacy policy: Android (Google Play)</h1>
-<p>Last updated: 2026-12-29.</p>
+<p>Last updated: January 1, 2027.</p>
 <p>This policy covers the Android version of Loupe ("the game", "the app"), made by Gregory Mendes (<a href="mailto:contato@gregorymendes.com">contato@gregorymendes.com</a>). Loupe has no accounts and no sign-in. Your progress, stars, settings and hint balance are stored on your device.</p>
-<p>The Android build uses four third-party services: Google AdMob (ads, with Google's consent form), Google Play Billing (in-app purchases), GameAnalytics (play data, which you can turn off) and Sentry (crash reports).</p>
+<p>The Android build uses Google AdMob (ads, with Google's consent form) and Google Play Billing (in-app purchases). Play data, crash reports and optional case feedback go to Lumus's own server. You can turn play data off.</p>
 <h2>Ads: Google AdMob</h2>
 <p>Loupe is free and shows ads: full-screen ads between levels, and optional video ads you can choose to watch for a hint or, if you do not have the Full Version, to open one new case a day (a case opened this way stays open). Buying the Full Version removes all forced ads between levels; optional rewarded video ads for a hint remain available unless you also hire Robin. Hiring Robin includes the Full Version (all 100 levels and no forced ads between levels) and gives unlimited hints.</p>
 <p>To show, measure and limit ads, and to protect against fraud, Google AdMob may collect and process:</p>
@@ -26,21 +26,37 @@ h1{font-size:1.8em}h2{font-size:1.25em;margin-top:1.6em}a{color:#2456c4}
 <p>Where the law requires it (for example in the EEA, the UK and Brazil), Google's consent form appears before personalised ads are used, and ads are personalised only if you agree. You can change your choice later under <em>Settings &gt; Privacy &gt; Ad privacy choices</em> when that option is shown, and you can reset or delete the advertising ID in your Android settings. Google's own policy: <a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a>.</p>
 <h2>Purchases: Google Play Billing</h2>
 <p>In-app purchases (Full Version, hint packs, Hire Robin, and Hire Robin for players who already own the Full Version) are handled entirely by Google Play. Loupe receives only which product was bought and a purchase token, which it uses to give you the item and to restore purchases on a new device, except hint packs: their hints are kept only on your device. We never see your payment details.</p>
-<h2>Play data: GameAnalytics</h2>
-<p>When you play, Loupe sends play data to GameAnalytics, so we can see which levels are too hard, too easy or broken. It contains:</p>
+<h2>Play data: Lumus's own server</h2>
+<p>When you play, Loupe sends play data to Lumus's own server, so we can see which cases are too hard, too easy or broken. It contains:</p>
 <ul>
 <li>a random ID the game creates on your device (not your advertising ID, and not linked to your name);</li>
-<li>your device model, operating system version and app version;</li>
-<li>your approximate location (such as your country), which GameAnalytics works out from your IP address;</li>
-<li>how you play: sessions, levels started, finished or left, times, stars, how accurate your taps are, hints, ads offered and watched, when you open the shop and what you buy there, camera controls and settings used, and errors.</li>
+<li>your device model, operating system version, app version, language and a coarse device tier;</li>
+<li>how you play: sessions, cases started, finished or left, times, stars, finds, wrong taps by screen zone, hints, ads offered and watched, when you open the shop and what you buy there, camera controls, settings, performance samples, and errors;</li>
+<li>gameplay input for analytics and replays: camera movement, taps and button presses inside the game. No personal data. Covered by the play-data switch.</li>
 </ul>
-<p>Play data is on by default. You can turn it off at any time under <em>Settings &gt; Privacy &gt; Play data</em>; the game then stops sending it and drops anything still waiting to be sent. Uninstalling Loupe deletes the random ID from your device. GameAnalytics' own notice, including a section for players and how long it keeps data: <a href="https://gameanalytics.com/trust/privacy-notice">https://gameanalytics.com/trust/privacy-notice</a>.</p>
-<h2>Crash reports: Sentry</h2>
-<p>When the game crashes, stops responding or hits an error, a report is sent to Sentry so we can fix the problem. It contains the error and its stack trace, a short log of what the game was doing just before, the app version, and basic device details such as model, operating system version and memory. It is not used to identify you and contains no name, email address or advertising ID.</p>
+<p>Play data is on by default. You can turn it off at any time under <em>Settings &gt; Privacy &gt; Play data</em>; the game then stops sending it and drops anything still waiting to be sent. Uninstalling Loupe deletes the random ID from your device.</p>
+<h2>Gameplay session replays</h2>
+<p>While play data is on, Loupe also records a replay of each play session: a log of gameplay input that lets us watch a session back on a top-down view of the map. It contains:</p>
+<ul>
+<li>camera position and zoom, and camera drags and pinches;</li>
+<li>taps and the point on the map they landed on, including whether a tap found an object, missed or hit a button;</li>
+<li>which in-game buttons you press (for example hint, pause or settings), hints used and objects found;</li>
+<li>which screen you are on (menu, case select, a case, results or pause) and whether the game is in the foreground;</li>
+<li>the screen size, the session ID, the ID of the current case attempt, and the same random install ID used for play data.</li>
+</ul>
+<p>Replays do not include anything you type, audio, your device's camera or photos, your contacts, or your precise location.</p>
+<p>We use replays to improve difficulty, fix bugs and understand crashes. Crash reports are tagged with the session ID, so we can open the replay of the session in which a crash happened.</p>
+<p>Replays are sent to Lumus's own analytics server (chronogame.lumus.gg), the same server that receives play data.</p>
+<p>Replays are on by default together with play data. The same switch, <em>Settings &gt; Privacy &gt; Play data</em>, turns replays off: the game stops recording and deletes any replay data still waiting to be sent.</p>
+<p>Replays are kept indefinitely. If you ask us to delete your data, your replays and their stored files are removed.</p>
+<h2>Crash reports</h2>
+<p>When the game crashes, stops responding or hits an error, a report is sent to Lumus's own server so we can fix the problem. It contains the error and its stack trace, a short log of what the game was doing just before, the app version, and basic device details such as model, operating system version and memory. It is not used to identify you and contains no name, email address or advertising ID. Switching play data off also stops crash reports.</p>
+<h2>Feedback</h2>
+<p>If you rate a case, Loupe sends the star rating, any short note you type, the map id, and the camera pose. A screenshot of the current screen is included only if you tick that box. Feedback is sent only when you choose to send it.</p>
 <h2>What we do not collect</h2>
-<p>Loupe does not ask for your name, email, contacts, photos or precise location, and it has no chat or user-generated content.</p>
+<p>Loupe does not ask for your name, email, contacts, photos or precise location, and it has no chat. Case feedback is optional and is not shown to other players.</p>
 <h2>Your rights (GDPR / LGPD)</h2>
-<p>You can ask for access to, or deletion of, data about you. Because Loupe itself keeps no data on a server, such requests are mostly handled by the services above (Google, GameAnalytics and Sentry). Email us and we will pass your request on or help you contact them. Legal bases: consent for personalised ads; legitimate interest for play data (which you can turn off at any time), crash reports, fraud prevention and non-personalised ads; performance of a contract for purchases.</p>
+<p>You can ask for access to, or deletion of, data about you. Play data, crash reports and feedback are held on Lumus's own server; email us and we will help. Ad and purchase requests are handled with Google. Legal bases: consent for personalised ads; legitimate interest for play data (which you can turn off at any time), crash reports, fraud prevention and non-personalised ads; performance of a contract for purchases.</p>
 <h2>In the game</h2>
 <p>The same facts appear in the game under <em>Settings &gt; Privacy</em> (and the "Privacy and data" line on the main menu), in all 12 languages the game supports. If this policy changes, that panel is updated to match.</p>
 <h2>Children</h2>
